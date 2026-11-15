@@ -177,17 +177,19 @@ python3 -m unittest discover -s tests -v   # テスト
 
 成果物の部分ごとに、裏付けになる学習と照会先を並べました。Palantir Learn の修了証（Badge of Completion）は、照会先を開くと第三者が修了を確かめられます。
 
-| 機能 | 裏付けになる学習（発行元・名称・発行日） | 照会先 |
-|---|---|---|
-| 生データを7つの規則で直す（`index.html` 目的1） | Palantir Technologies「Deep Dive: Building Your First Pipeline」2026年10月24日 | https://verify.skilljar.com/c/eshgfevgsdpc |
-| 車両一覧と不具合の受付箱の画面（`index.html` 目的2・目的3） | Palantir Technologies「Deep Dive: Building Your First Application」2026年10月24日 | https://verify.skilljar.com/c/mgad4nzqmcsa |
-| 車両一覧の絞り込みと詳細表示 | Amazon Web Services Training and Certification「AWS Knowledge: Business Intelligence - Training Badge」2025年11月10日 | https://www.credly.com/badges/47e6d276-9782-4f77-ba7a-f60e486e7ed2 |
-| オブジェクト型・リンク型・アクション型の定義（`OBJECT_TYPES`、`LINK_TYPES`、`ACTIONS`） | Palantir Technologies「Deep Dive: Creating Your First Ontology」2026年10月24日 | https://verify.skilljar.com/c/6q7juir22ytx |
-| 複数のオブジェクトとリンクを読んで判定する規則（`_rule_assign`、`_rule_vehicle_status` ほか） | Palantir Technologies「Speedrun: Your First Ontology Function」2026年10月24日 | https://verify.skilljar.com/c/995cz4xr3rcb |
-| アクション型を、AIに渡す道具の定義にする（`tool_definitions`） | Palantir Technologies「Speedrun: Your First AIP Workflow」2026年10月24日 | https://verify.skilljar.com/c/mn24dnddn7sk |
-| AIエージェントの提案を、アクションの形と理由つきで受け、人が承認して反映する（`propose`、`approve`、`decline`） | Palantir Technologies「Speedrun: Your First Agentic AIP Workflow」2026年10月24日 | https://verify.skilljar.com/c/wpfcqyvznoie |
-| 理由の入力を求める操作、個人情報の印と伏せ字、操作の記録（`needs_reason`、`Prop.marking`、`read`、`audit_log`） | Palantir Technologies「Deep Dive: Data Protection Tools in Foundry」2026年10月24日 | https://verify.skilljar.com/c/ftf84akuvcjb |
-| Foundry と AIP の用語での整理（`index.html` の「Foundryとの対応」） | Palantir Technologies「Foundry & AIP Builder Foundations」2026年10月24日 | https://verify.skilljar.com/c/uri2mxcyfmts |
+| 求められる力 | 機能 | 裏付けになる学習（発行元・名称・発行日） | 照会先 |
+|---|---|---|---|
+| データ活用（Python・SQL・BI） | 生データを7つの規則で直す（`index.html` 目的1） | Palantir Technologies「Deep Dive: Building Your First Pipeline」2026年10月24日 | https://verify.skilljar.com/c/eshgfevgsdpc |
+| データ活用（Python・SQL・BI） | 車両一覧と不具合の受付箱の画面（`index.html` 目的2・目的3） | Palantir Technologies「Deep Dive: Building Your First Application」2026年10月24日 | https://verify.skilljar.com/c/mgad4nzqmcsa |
+| データ活用（Python・SQL・BI） | 車両一覧の絞り込みと詳細表示 | Amazon Web Services Training and Certification「AWS Knowledge: Business Intelligence - Training Badge」2025年11月10日 | https://www.credly.com/badges/47e6d276-9782-4f77-ba7a-f60e486e7ed2 |
+| データ活用（Python・SQL・BI） | オブジェクト型・リンク型・アクション型の定義（`OBJECT_TYPES`、`LINK_TYPES`、`ACTIONS`） | Palantir Technologies「Deep Dive: Creating Your First Ontology」2026年10月24日 | https://verify.skilljar.com/c/6q7juir22ytx |
+| データ活用（Python・SQL・BI） | 複数のオブジェクトとリンクを読んで判定する規則（`_rule_assign`、`_rule_vehicle_status` ほか） | Palantir Technologies「Speedrun: Your First Ontology Function」2026年10月24日 | https://verify.skilljar.com/c/995cz4xr3rcb |
+| 生成AI・LLMの実装（RAG・エージェント・MCP） | アクション型を、AIに渡す道具の定義にする（`tool_definitions`） | Palantir Technologies「Speedrun: Your First AIP Workflow」2026年10月24日 | https://verify.skilljar.com/c/mn24dnddn7sk |
+| 生成AI・LLMの実装（RAG・エージェント・MCP） | AIエージェントの提案を、アクションの形と理由つきで受け、人が承認して反映する（`propose`、`approve`、`decline`） | Palantir Technologies「Speedrun: Your First Agentic AIP Workflow」2026年10月24日 | https://verify.skilljar.com/c/wpfcqyvznoie |
+| セキュリティ・ガバナンス | 理由の入力を求める操作、個人情報の印と伏せ字、操作の記録（`needs_reason`、`Prop.marking`、`read`、`audit_log`） | Palantir Technologies「Deep Dive: Data Protection Tools in Foundry」2026年10月24日 | https://verify.skilljar.com/c/ftf84akuvcjb |
+| データ活用（Python・SQL・BI） | Foundry と AIP の用語での整理（`index.html` の「Foundryとの対応」） | Palantir Technologies「Foundry & AIP Builder Foundations」2026年10月24日 | https://verify.skilljar.com/c/uri2mxcyfmts |
+
+「求められる力」の分け方は、[プロフィール](https://github.com/takashi-101) の「FDE・AXで求められる力と、その根拠」と同じです。
 
 Palantir Learn の修了証は全部で18件あり、どれも証明書番号で https://verify.skilljar.com/c/【番号】 から照会できます。
 
